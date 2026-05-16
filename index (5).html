@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мини-разбор энергии</title>
+
+<style>
+body{
+margin:0;
+padding:20px;
+font-family:Arial,sans-serif;
+background:#120818;
+color:#f5e8c8;
+}
+
+.container{
+max-width:700px;
+margin:auto;
+background:#1b0f2b;
+padding:30px;
+border-radius:24px;
+border:1px solid rgba(212,175,55,0.3);
+}
+
+.question{
+font-size:32px;
+margin-bottom:24px;
+line-height:1.3;
+}
+
+.answer-btn{
+display:block;
+width:100%;
+margin-bottom:14px;
+padding:18px;
+border-radius:16px;
+border:1px solid rgba(212,175,55,0.3);
+background:#241338;
+color:#f5e8c8;
+cursor:pointer;
+font-size:15px;
+text-align:left;
+}
+
+.result{
+display:none;
+margin-top:24px;
+padding:22px;
+border-radius:18px;
+background:#241338;
+line-height:1.7;
+}
+
+.telegram-btn{
+display:inline-block;
+margin-top:20px;
+padding:16px 24px;
+background:#d4af37;
+color:#1b1027;
+text-decoration:none;
+border-radius:14px;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="question">
+Какая энергия сейчас мешает тебе выйти на свой путь?
+</div>
+
+<button class="answer-btn" onclick="showResult(1)">
+Я постоянно откладываю важные решения и боюсь ошибиться
+</button>
+
+<button class="answer-btn" onclick="showResult(2)">
+У меня много идей, но нет ощущения стабильности
+</button>
+
+<button class="answer-btn" onclick="showResult(3)">
+Я чувствую усталость и потерю интереса к жизни
+</button>
+
+<button class="answer-btn" onclick="showResult(4)">
+Я будто живу не свою жизнь и не понимаю куда идти
+</button>
+
+<div class="result" id="result">
+<h2 id="resultTitle"></h2>
+<p id="resultText"></p>
+
+<a class="telegram-btn" href="https://t.me/Svetlana_taronumerolog" target="_blank">
+Записаться к Светлане
+</a>
+</div>
+
+</div>
+
+<script>
+
+function showResult(type){
+
+const result = document.getElementById('result');
+const title = document.getElementById('resultTitle');
+const text = document.getElementById('resultText');
+
+if(type === 1){
+title.innerHTML = 'Тебе мешает энергия страха';
+text.innerHTML = 'Ты слишком долго пытаешься всё просчитать и боишься ошибиться.';
+}
+
+if(type === 2){
+title.innerHTML = 'Тебе мешает распыление';
+text.innerHTML = 'Когда внутри много идей и ожиданий — сложно удерживать фокус.';
+}
+
+if(type === 3){
+title.innerHTML = 'Тебе мешает внутреннее выгорание';
+text.innerHTML = 'Ты слишком долго держалась и тащила всё на себе.';
+}
+
+if(type === 4){
+title.innerHTML = 'Тебе мешает чужой сценарий';
+text.innerHTML = 'Ты слишком долго жила ради ожиданий других людей.';
+}
+
+result.style.display='block';
+
+}
+
+</script>
+
+</body>
+</html>
